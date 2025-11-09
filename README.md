@@ -19,5 +19,5 @@ A simple and customizable password generator built using HTML, CSS, and JavaScri
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MukeshYaragopu/password_generator.git
+   git clone https://github.com/yaragopumukesh/password_generator.git
    cd password_generator
